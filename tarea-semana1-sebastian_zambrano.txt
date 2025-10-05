@@ -1,0 +1,33 @@
+    1  git config --global sebastian9zambrano10@gmail.com
+    2  git config --global user.name Sebastt
+    3  git config --global user.email "sebastian9zambrano10@gmail.com"
+    4  cd .
+    5  ls -la
+    6   cd Documents/
+    7  mkdir proyecto_comandos
+    8  cd proyecto_comandos/
+    9  mkdir documentos imagenes scripts
+   10  cd 
+   11  cd Documents/
+   12  cd proyecto_comandos/
+   13  cd documentos
+   14  nano notas.txt
+   15  cp notas.txt ../scripts/backup_notas.txt
+   16  mv ../scripts/backup_notas.txt ../imagenes/
+   17  cat notas.txt > resumen.txt
+   18  echo "Linea nueva para el archivo" >> resumen.txt
+   19  rm ../imagenes/backup_notas.txt
+   20  cd ..
+   21  cd imagenes/
+   22  ls -la
+   23  cd .
+   24  cd 
+   25  cd Documents/
+   26  cd proyecto_comandos/
+   27  cd imagenes/
+   28  rmdir ../imagenes
+   29  cd ..
+   30  rmdir ../imagenes
+   31  cd imagenes
+   32  cd ..
+   33  history | tee tarea-semana1-sebastian_zambrano.txt
